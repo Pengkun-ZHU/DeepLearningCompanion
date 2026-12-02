@@ -11,6 +11,7 @@ This roadmap tracks the planned lessons and long-term goals for **DeepLearningCo
 | 02 | Indexing and Broadcasting | ✅ Published |
 | 03 | Matrix Multiplication — Foundations, Performance, and Backends | ✅ Published |
 | 04 | CUDA GEMM — From Naive to Tiled | ✅ Published |
+| 04b | [Distributed GEMM and Collective Communication](./lessons/Lesson04b-Distributed-GEMM-and-Collectives.md) | ✅ Published |
 | 05 | Norms, Special Matrices, and Decompositions | ✅ Published |
 | 06 | Probability, Information Theory, and Numerical Stability | ✅ Published |
 | 07 | Gradient-Based Optimisation Foundations | 🔄 In Progress |
@@ -60,4 +61,3 @@ The goal is to let learners focus entirely on the concepts and code, without eve
 ### Status
 
 This feature is in the **planning stage**. The immediate focus is on completing the lesson content. The web platform will be developed once the core curriculum is stable.
-
