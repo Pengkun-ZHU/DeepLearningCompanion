@@ -1,4 +1,4 @@
-# Lesson 04 — CUDA shared memory and GEMM: From Naïve to Tiled
+# Lesson 04a — CUDA shared memory and GEMM: From Naïve to Tiled
 
 |Book|Chapter|Section|
 |---|---|---|
@@ -556,12 +556,6 @@ Real GEMM libraries extend this principle to multiple levels of the memory hiera
 
 ## Next Lesson
 
-**Lesson 05 — Norms, Special Matrices, and Decompositions**
+[Lesson 04b — Distributed GEMM and Collective Communication](./Lesson04b-Distributed-GEMM-and-Collectives.md)
 
-We return to the *Deep Learning* book to cover the remaining sections of Chapter 2:
-
-- vector and matrix norms;
-- special matrix types (symmetric, orthogonal, diagonal);
-- eigendecomposition;
-- singular value decomposition;
-- their PyTorch counterparts.
+What if the tiles along the inner dimension live on different GPUs? We'll combine partial matrix products with `all_reduce` and see when gathering pieces is more appropriate than adding them.
