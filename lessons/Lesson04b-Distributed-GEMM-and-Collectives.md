@@ -5,6 +5,8 @@
 | Deep Learning | 2 — Linear Algebra | Revisit §2.2, Multiplying Matrices and Vectors |
 | [NCCL User Guide](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html) | Collective Operations | AllReduce, ReduceScatter, AllGather |
 
+Previous lesson: [Lesson 04a — CUDA shared memory and GEMM: From Naïve to Tiled](./Lesson04a-CUDA-GEMM-From-Naive-to-Tiled.md)
+
 ## Objectives
 
 By the end of this lesson you should be able to:
