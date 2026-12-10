@@ -15,7 +15,8 @@ This roadmap tracks the planned lessons and long-term goals for **DeepLearningCo
 | 05 | Norms, Special Matrices, and Decompositions | ✅ Published |
 | 06 | Probability, Information Theory, and Numerical Stability | ✅ Published |
 | 07 | Gradient-Based Optimisation Foundations | 🔄 In Progress |
-| 08 | [Computational Graphs and Autograd](./lessons/Lesson08-Computational-Graphs-and-Autograd.md) | 🔄 In Progress |
+| 08a | [Computational Graphs and Autograd](./lessons/Lesson08a-Computational-Graphs-and-Autograd.md) | 🔄 In Progress |
+| 08b | [Static Graphs, Fusion, and GPU Execution](./lessons/Lesson08b-Static-Graphs-Fusion-and-GPU-Execution.md) | 🔄 In Progress |
 | 09 | Learning Algorithms and the ML Pipeline | 🔲 Planned |
 | | ⋯ | |
 | | **To Be Decided** | |

@@ -1,4 +1,4 @@
-# Lesson 08 — Computational Graphs and Autograd
+# Lesson 08a — Computational Graphs and Autograd
 
 |Book|Chapter|Section|
 |---|---|---|
@@ -245,6 +245,6 @@ PyTorch records differentiable operations during the forward pass and uses rever
 
 ## Next Lesson
 
-**Lesson 09 — Learning Algorithms and the ML Pipeline**
+**Lesson 08b — Static Graphs, Fusion, and GPU Execution**
 
-We will connect the book's definition of a learning algorithm to datasets, training and test splits, and a complete PyTorch training loop.
+We will look beyond gradient calculation: how compilers and runtimes use stable computation structure to fuse operators, capture GPU work, and reuse distributed communication setup.
